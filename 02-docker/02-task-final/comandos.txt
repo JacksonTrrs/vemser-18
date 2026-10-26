@@ -1,0 +1,34 @@
+Jackson da Silva Torres - 26/10/2026
+
+$ docker pull docker/welcome-to-docker
+Baixa a imagem welcome-to-docker do repositório público do Docker Hub para a máquina local.
+
+$ docker run --detach --name welcome --publish 8080:80 docker/welcome-to-docker
+Cria e inicia o contêiner welcome em segundo plano (--detach), mapeando a porta interna 80 do contêiner para porta externa 8080 da sua máquina (--publish).
+
+$ docker rm --force welcome
+Força a parada e remove imediatamente o contêiner welcome.
+
+$ docker compose up --build --detach
+Lê o arquivo compose.yml, constrói as imagens necessárias (--build) e inicia todos os serviços em segundo plano (--detach).
+
+$ docker compose ps
+Lista o status e as informações dos contêineres que estão sendo gerenciados pelo arquivo Compose atual.
+
+$ docker build --tag jacksontrrs/getting-started-todo-app .
+Constrói uma nova imagem Docker utilizando o Dockerfile do diretório atual (.) e a nomeia com a tag especificada.
+
+$ docker run --detach --name todo --publish 8080:3000 jacksontrrs/getting-started-todo-app
+Inicia o contêiner chamado todo em segundo plano a partir da imagem recém-criada, mapeando a porta interna 3000 para a externa 8080.
+
+$ docker login
+Autentica o seu terminal com a sua conta do Docker Hub.
+
+$ docker push jacksontrrs/getting-started-todo-app
+Faz o upload (envio) da sua imagem local para o seu repositório remoto no Docker Hub.
+
+$ docker rm --force todo
+Interrompe a execução e exclui o contêiner todo de forma forçada.
+
+$ docker compose down --volumes
+Para e destrói todos os contêineres e redes do compose.yml, além de excluir permanentemente os volumes de dados associados (--volumes).
