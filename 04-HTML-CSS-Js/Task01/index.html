@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="VidaMais Saúde - Cuidando da sua saúde com excelência e dedicação." />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+    <title>VidaMais Saúde | Página inicial</title>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <header>
+      <img src="img/logo.png" alt="" width="40" height="40" />
+      <strong>VidaMais Saúde</strong>
+
+      <nav aria-label="Navegação principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="planos.html">Planos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+
+      <div role="group" aria-label="Controles de acessibilidade">
+        <button id="aumentar-fonte" type="button" aria-label="Aumentar o texto">A+</button>
+        <button id="diminuir-fonte" type="button" aria-label="Diminuir o texto">A-</button>
+        <button id="alternar-alto-contraste" type="button" aria-pressed="false">Alto contraste</button>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <section>
+        <h1>Cuidar da sua saúde é a nossa prioridade!</h1>
+
+        <p>A VidaMais Saúde oferece planos para você, sua família e sua empresa.</p>
+
+        <a href="planos.html">Conheça nossos planos</a>
+        <a href="contato.html">Solicite uma cotação</a>
+
+        <figure>
+          <img id="imagem-banner" src="img/banner-atendimento.jpg" alt="" width="640" height="360" />
+          <figcaption>Cuidado e atenção em todos os momentos.</figcaption>
+
+          <button id="alternar-filtro-imagem" type="button" aria-pressed="false">Ativar filtro da imagem</button>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Por que escolher a VidaMais Saúde?</h2>
+
+        <article>
+          <h3>Atendimento humanizado</h3>
+          <p>Cuidado e atenção para cada pessoa.</p>
+        </article>
+
+        <article>
+          <h3>Diferentes modalidades</h3>
+          <p>Planos individuais, familiares e empresariais.</p>
+        </article>
+
+        <article>
+          <h3>Praticidade</h3>
+          <p>Informações claras e facilidade no atendimento.</p>
+        </article>
+      </section>
+      <section>
+        <h2>Precisa de ajuda?</h2>
+
+        <p>Conheça nossos planos ou entre em contato conosco.</p>
+
+        <a href="planos.html">Ver planos</a>
+        <a href="contato.html">Fale conosco</a>
+      </section>
+
+      <section>
+        <h2>Emergência médica</h2>
+        <p>Para atendimento de urgência pelo serviço público, ligue:</p>
+        <a href="tel:192">SAMU — 192</a>
+      </section>
+    </main>
+
+    <!-- Rodapé do site -->
+    <footer>
+      <p>VidaMais Saúde — Cuidado que acompanha você.</p>
+      <p><a href="contato.html#formulario-contato">Atendimento e ouvidoria</a></p>
+      <p>Emergência: <a href="tel:192">192</a></p>
+      <p>&copy; <span id="ano-atual">2026</span> VidaMais Saúde.</p>
+    </footer>
+  </body>
+</html>
