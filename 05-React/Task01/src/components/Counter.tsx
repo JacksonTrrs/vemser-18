@@ -13,13 +13,13 @@ export default function Counter({ label, initial = 0 }: CounterProps) {
   const [count, setCount] = useState(initial);
 
   return (
-    <div>
+    <div className="inline-flex items-center gap-3 rounded-xl border bg-white p-3">
       <span>{label}</span>
-      <button type="button" onClick={() => setCount((c) => c - 1)}>
+      <button className="disabled:opacity-40 active:scale-95 size-9 rounded-lg bg-brand text-white hover:bg-brand/90" type="button" onClick={() => setCount((c) => c - 1)}>
         −
       </button>
-      <span>{count}</span>
-      <button type="button" onClick={() => setCount((c) => c + 1)}>
+      <span className="w-8 text-center font-mono text-lg tabular-nums">{count}</span>
+      <button className="disabled:opacity-40 active:scale-95 size-9 rounded-lg bg-brand text-white hover:bg-brand/90" type="button" onClick={() => setCount((c) => c + 1)}>
         +
       </button>
     </div>

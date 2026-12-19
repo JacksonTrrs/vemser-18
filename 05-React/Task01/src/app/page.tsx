@@ -26,7 +26,7 @@ export default function Home() {
     <>
       <PageHero badge="Pesquisa · Módulo React" title="Do TypeScript ao Next.js" subtitle="Um mini site feito com Next.js (App Router) e Tailwind CSS para resumir os principais conceitos do ecossistema React." />
 
-      <div>
+      <div className="grid gap-6 md:grid-cols-3">
         {topics.map((topic) => (
           <TopicCard key={topic.href} {...topic} />
         ))}
@@ -34,23 +34,23 @@ export default function Home() {
 
       <section>
         <h2>Como este site foi construído</h2>
-        <ul>
-          <li>
+        <ul className="grid gap-3 sm:grid-cols-2">
+          <li className="rounded-lg bg-white p-3 border">
             ✅ Componentes <code>Header</code> e <code>Footer</code> no layout raiz
           </li>
-          <li>
+          <li className="rounded-lg bg-white p-3 border">
             ✅ Navegação com o componente <code>&lt;Link&gt;</code>
           </li>
-          <li>
+          <li className="rounded-lg bg-white p-3 border">
             ✅ Passagem de props (<code>PageHero</code>, <code>TopicCard</code>, <code>InfoCard</code>…)
           </li>
-          <li>
+          <li className="rounded-lg bg-white p-3 border">
             ✅ 4 rotas: <code>/</code>, <code>/typescript</code>, <code>/react-vite</code>, <code>/nextjs</code>
           </li>
-          <li>
+          <li className="rounded-lg bg-white p-3 border">
             ✅ App Router (pasta <code>app/</code>)
           </li>
-          <li>✅ Estilização com Tailwind CSS</li>
+          <li className="rounded-lg bg-white p-3 border">✅ Estilização com Tailwind CSS</li>
         </ul>
       </section>
     </>

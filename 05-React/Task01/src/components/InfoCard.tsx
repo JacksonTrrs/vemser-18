@@ -5,16 +5,16 @@ type InfoCardProps = {
 };
 
 const tones = {
-  indigo: "",
-  emerald: "",
-  amber: "",
-  sky: "",
+  indigo: "border-indigo-200 bg-indigo-50",
+  emerald: "border-emerald-200 bg-emerald-50",
+  amber: "border-amber-200 bg-amber-50",
+  sky: "border-sky-200 bg-sky-50",
 };
 
 export default function InfoCard({ title, children, tone = "indigo" }: InfoCardProps) {
   return (
-    <div>
-      <h3>{title}</h3>
+    <div className={`rounded-xl border p-5 ${tones[tone]}`}>
+      <h3 className="font-semibold mb-2">{title}</h3>
       <div>{children}</div>
     </div>
   );

@@ -160,7 +160,7 @@ export default function NextjsPage() {
       </Section>
 
       <Section title="Server Components × Client Components">
-        <div>
+        <div className="grid gap-4 md:grid-cols-2">
           <InfoCard title="🖥️ Server Component" tone="indigo">
             <p>
               Renderizado <strong>no servidor</strong>. É o padrão no App Router.
