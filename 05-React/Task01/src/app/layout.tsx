@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Container from "@/components/Container";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -13,10 +14,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt-BR">
-      <body className="min-h-screen flex flex-col bg-slate-50 text-slate-800 antialiased">
+    <html lang="pt-BR" className="scroll-smooth">
+      <body className="flex min-h-screen flex-col bg-slate-50 leading-relaxed text-slate-800 antialiased">
         <Header />
-        <main className="flex-1 max-w-5xl w-full px-4 py-10 space-y-16">{children}</main>
+        <main className="flex-1">
+          <Container className="space-y-16 py-10">{children}</Container>
+        </main>
         <Footer />
       </body>
     </html>

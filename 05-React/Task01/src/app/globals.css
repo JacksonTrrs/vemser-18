@@ -3,3 +3,32 @@
 @theme {
   --color-brand: #4f46e5;
 }
+
+@layer base {
+  /* Código inline (o <code> dentro de <pre> fica de fora: é estilizado pelo CodeBlock) */
+  :not(pre) > code {
+    @apply rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[0.9em] text-brand;
+  }
+
+  /* Listas "de texto": as que já têm className (nav, footer, cards) não são afetadas */
+  ul:not([class]) {
+    @apply list-disc space-y-1 pl-5;
+  }
+
+  ol:not([class]) {
+    @apply list-decimal space-y-1 pl-5;
+  }
+}
+
+/* Botões reutilizáveis: funcionam em <button> e em <Link> */
+@utility btn {
+  @apply inline-flex items-center justify-center rounded-lg font-medium transition active:scale-95 disabled:cursor-not-allowed disabled:opacity-40;
+}
+
+@utility btn-primary {
+  @apply btn bg-brand text-white hover:bg-brand/90;
+}
+
+@utility btn-secondary {
+  @apply btn border border-slate-300 bg-white text-slate-600 hover:bg-slate-50;
+}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import Section from "@/components/Section";
 import InfoCard from "@/components/InfoCard";
+import CardGrid from "@/components/CardGrid";
 import CodeBlock from "@/components/CodeBlock";
 
 export const metadata: Metadata = { title: "Transpilação TS → JS" };
@@ -65,10 +66,10 @@ export default function TypescriptPage() {
       </Section>
 
       <Section title="Antes e depois">
-        <div>
+        <CardGrid cols={1}>
           <CodeBlock filename="usuario.ts (entrada)" code={tsCode} />
           <CodeBlock filename="usuario.js (saída do tsc)" code={jsCode} />
-        </div>
+        </CardGrid>
         <p>
           Repare: a <code>interface Usuario</code> e as anotações <code>: string</code> desapareceram. Já o <code>enum</code> gerou código real, pois existe em tempo de execução.
         </p>
@@ -76,7 +77,7 @@ export default function TypescriptPage() {
 
       <Section title="Checagem de tipos × geração de código">
         <p>São duas etapas diferentes, e as ferramentas modernas costumam separá-las:</p>
-        <div>
+        <CardGrid cols={2}>
           <InfoCard title="tsc (TypeScript Compiler)" tone="indigo">
             <p>
               O compilador oficial da Microsoft. <strong>Checa os tipos</strong> e também pode emitir o <code>.js</code>. Comando: <code>npx tsc</code>. A versão 7 do TypeScript trouxe um compilador reescrito em Go, bem mais rápido.
@@ -87,7 +88,7 @@ export default function TypescriptPage() {
               Apenas <strong>removem os tipos</strong> e convertem a sintaxe, sem checar erros — por isso são muito rápidos. O Vite usa o esbuild/Oxc e o Next.js usa o SWC (escrito em Rust).
             </p>
           </InfoCard>
-        </div>
+        </CardGrid>
         <p>
           Em projetos Vite e Next.js o <code>tsconfig.json</code> costuma ter <code>&quot;noEmit&quot;: true</code>: o <code>tsc</code> (ou o editor) só valida os tipos, e o bundler gera o JavaScript final.
         </p>
@@ -98,11 +99,11 @@ export default function TypescriptPage() {
       </Section>
 
       <Section title="Fluxo resumido">
-        <div>
+        <div className="flex flex-wrap items-center gap-2">
           {["Código .ts / .tsx", "Checagem de tipos", "Remoção de tipos", "Conversão para o target", "JavaScript .js"].map((step, i, arr) => (
-            <span key={step}>
-              <span>{step}</span>
-              {i < arr.length - 1 && <span>→</span>}
+            <span key={step} className="flex items-center gap-2">
+              <span className="rounded-full bg-brand/10 px-4 py-2 text-sm font-medium text-brand">{step}</span>
+              {i < arr.length - 1 && <span className="text-slate-400">→</span>}
             </span>
           ))}
         </div>

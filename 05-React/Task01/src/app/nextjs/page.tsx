@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import Section from "@/components/Section";
 import InfoCard from "@/components/InfoCard";
+import CardGrid from "@/components/CardGrid";
 import CodeBlock from "@/components/CodeBlock";
 import Counter from "@/components/Counter";
 
@@ -94,16 +95,16 @@ export default function NextjsPage() {
           O modelo <strong>original</strong> do Next.js, ainda suportado. As rotas ficam na pasta <code>pages/</code> e cada arquivo vira uma rota. Todos os componentes são do tipo cliente (hidratados no navegador) e a busca de dados usa funções especiais.
         </p>
         <CodeBlock filename="estrutura com Pages Router" code={pagesRouterTree} />
-        <div>
-          <table>
-            <thead>
+        <div className="overflow-x-auto rounded-xl border border-slate-200">
+          <table className="w-full text-left text-sm [&_th]:px-4 [&_th]:py-3 [&_td]:px-4 [&_td]:py-3">
+            <thead className="bg-slate-100 text-slate-600">
               <tr>
                 <th>Característica</th>
                 <th>App Router</th>
                 <th>Pages Router</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody className="divide-y divide-slate-200 [&_tr]:hover:bg-slate-50">
               <tr>
                 <td>Pasta</td>
                 <td>
@@ -160,7 +161,7 @@ export default function NextjsPage() {
       </Section>
 
       <Section title="Server Components × Client Components">
-        <div className="grid gap-4 md:grid-cols-2">
+        <CardGrid cols={2}>
           <InfoCard title="🖥️ Server Component" tone="indigo">
             <p>
               Renderizado <strong>no servidor</strong>. É o padrão no App Router.
@@ -192,11 +193,11 @@ export default function NextjsPage() {
               </li>
             </ul>
           </InfoCard>
-        </div>
-        <div>
+        </CardGrid>
+        <CardGrid cols={1}>
           <CodeBlock filename="Server Component" code={serverCode} />
           <CodeBlock filename="components/Counter.tsx" code={clientCode} />
-        </div>
+        </CardGrid>
         <p>
           <strong>Dica:</strong> mantenha a maior parte da página como Server Component e use <code>&quot;use client&quot;</code> só nas partes interativas. Esta página é um Server Component, mas o contador abaixo é um Client Component que recebe a prop <code>label</code>:
         </p>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import Section from "@/components/Section";
 import InfoCard from "@/components/InfoCard";
+import CardGrid from "@/components/CardGrid";
 import CodeBlock from "@/components/CodeBlock";
 
 export const metadata: Metadata = { title: "React + Vite" };
@@ -82,7 +83,7 @@ export default function ReactVitePage() {
           O pacote <code>react</code> descreve componentes, hooks e o Virtual DOM. Quem conecta isso ao <strong>DOM real do navegador</strong> é o <code>react-dom</code>. Ele compara as mudanças (reconciliação) e atualiza apenas o necessário na página.
         </p>
         <CodeBlock filename="src/main.tsx" code={mainTsx} />
-        <div>
+        <CardGrid cols={3}>
           <InfoCard title="react-dom/client" tone="sky">
             <p>
               <code>createRoot</code> e <code>hydrateRoot</code>: renderizam e hidratam a aplicação no navegador.
@@ -96,11 +97,11 @@ export default function ReactVitePage() {
               Utilitários como <code>createPortal</code> e <code>flushSync</code>. Versão atual: <strong>19.x</strong>, sempre igual à do <code>react</code>.
             </p>
           </InfoCard>
-        </div>
+        </CardGrid>
       </Section>
 
       <Section title="React Router">
-        <div>
+        <CardGrid cols={3}>
           <InfoCard title="📦 Versão" tone="amber">
             <p>
               Linha atual: <strong>v8</strong> (8.x no npm em dez/2026). A v7 (2024) unificou o React Router com o framework Remix e passou a usar o pacote único <code>react-router</code> (antes <code>react-router-dom</code>).
@@ -116,7 +117,7 @@ export default function ReactVitePage() {
               Faz o roteamento no <strong>cliente</strong>: troca o componente exibido conforme a URL sem recarregar a página. Suporta rotas aninhadas, parâmetros, <code>loader</code> e <code>action</code>.
             </p>
           </InfoCard>
-        </div>
+        </CardGrid>
         <p>
           Ele pode ser usado em três modos: <strong>declarativo</strong> (<code>&lt;BrowserRouter&gt;</code> + <code>&lt;Routes&gt;</code>), <strong>data</strong> (<code>createBrowserRouter</code>, mostrado abaixo) e <strong>framework</strong> (com plugin do Vite, SSR e rotas por arquivo — o antigo Remix).
         </p>
