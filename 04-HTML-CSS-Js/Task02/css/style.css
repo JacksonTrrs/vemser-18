@@ -1,0 +1,432 @@
+/* 1. VARIÁVEIS DE CORES */
+:root {
+  --cor-primaria: #174c3c;
+  --cor-primaria-hover: #10382c;
+  --cor-destaque: #e58c55;
+  --cor-fundo: #fbfaf6;
+  --cor-fundo-secao: #e7f1eb;
+  --cor-card: #ffffff;
+  --cor-texto: #1b2923;
+  --cor-texto-suave: #55625b;
+  --cor-borda: #d9e2dc;
+  --cor-whatsapp: #1f9d55;
+}
+
+/* Alto contraste */
+body.alto-contraste {
+  --cor-primaria: #ffff00;
+  --cor-primaria-hover: #ffd700;
+  --cor-destaque: #ffb000;
+  --cor-fundo: #000000;
+  --cor-fundo-secao: #111111;
+  --cor-card: #000000;
+  --cor-texto: #ffffff;
+  --cor-texto-suave: #ffffff;
+  --cor-borda: #ffffff;
+  --cor-whatsapp: #ffff00;
+}
+
+body.alto-contraste .btn-primario,
+body.alto-contraste .btn-whatsapp {
+  color: #000000;
+}
+
+body.alto-contraste .contato-caixa {
+  border: 2px solid #ffffff;
+}
+
+
+/* 2. RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--cor-primaria);
+}
+
+section {
+  padding: 60px 0;
+}
+
+
+/* 3. BOTÕES */
+.btn-primario,
+.btn-whatsapp {
+  display: inline-block;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primario {
+  background-color: var(--cor-primaria);
+}
+
+.btn-primario:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+.btn-primario:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.btn-whatsapp {
+  background-color: var(--cor-whatsapp);
+}
+
+.btn-whatsapp:hover {
+  opacity: 0.85;
+}
+
+.btn-contraste {
+  background: transparent;
+  border: 2px solid var(--cor-primaria);
+  color: var(--cor-primaria);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+/* 4. HEADER */
+.header {
+  background-color: var(--cor-card);
+  border-bottom: 1px solid var(--cor-borda);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--cor-primaria);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--cor-destaque);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+}
+
+.menu a {
+  color: var(--cor-texto);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: var(--cor-destaque);
+}
+
+.menu .btn-whatsapp,
+.menu .btn-whatsapp:hover {
+  color: #ffffff;
+}
+
+.btn-menu {
+  display: none;
+  background: transparent;
+  border: 2px solid var(--cor-primaria);
+  color: var(--cor-primaria);
+  font-size: 1.3rem;
+  padding: 2px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* 5. BANNER */
+.banner-grid {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.banner-texto {
+  flex: 1;
+}
+
+.banner-texto h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  color: var(--cor-primaria);
+}
+
+.banner-texto p {
+  color: var(--cor-texto-suave);
+  font-size: 1.1rem;
+  margin: 20px 0 30px;
+}
+
+.banner-imagem {
+  flex: 1;
+}
+
+.banner-imagem img {
+  height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+
+/* 6. SOBRE */
+.sobre {
+  background-color: var(--cor-fundo-secao);
+  text-align: center;
+}
+
+.sobre p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--cor-texto-suave);
+}
+
+
+/* 7. RAÇAS / CARDS */
+.racas > .container > p {
+  color: var(--cor-texto-suave);
+}
+
+.controles {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0 10px;
+}
+
+.controles input {
+  flex: 1;
+  max-width: 350px;
+  padding: 10px 14px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: var(--cor-card);
+  color: var(--cor-texto);
+}
+
+.mensagem {
+  color: var(--cor-texto-suave);
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--cor-card);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.card-corpo {
+  padding: 18px;
+}
+
+.card-corpo h3 {
+  text-transform: capitalize;
+  margin-bottom: 5px;
+}
+
+.card-corpo p {
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+
+/* 8. CUIDADOS */
+.cuidados {
+  background-color: var(--cor-fundo-secao);
+}
+
+.cuidados-grid {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.cuidados-grid img {
+  width: 40%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.lista-cuidados {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.lista-cuidados li {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.lista-cuidados p {
+  color: var(--cor-texto-suave);
+}
+
+
+/* 9. CONTATO */
+.contato-caixa {
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 20px;
+}
+
+.contato-caixa h2 {
+  color: #ffffff;
+}
+
+.contato-caixa p {
+  margin-bottom: 25px;
+}
+
+body.alto-contraste .contato-caixa {
+  background-color: #000000;
+}
+
+body.alto-contraste .contato-caixa h2 {
+  color: var(--cor-primaria);
+}
+
+
+/* 10. FOOTER */
+.footer {
+  border-top: 1px solid var(--cor-borda);
+  padding: 25px 0;
+  text-align: center;
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+}
+
+
+/* 11. RESPONSIVO */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner-texto h1 {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .btn-menu {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    background-color: var(--cor-card);
+    border-bottom: 1px solid var(--cor-borda);
+  }
+
+  .menu.aberto {
+    display: flex;
+  }
+
+  .banner-grid,
+  .cuidados-grid {
+    flex-direction: column;
+  }
+
+  .banner-texto h1 {
+    font-size: 2rem;
+  }
+
+  .banner-imagem,
+  .cuidados-grid img {
+    width: 100%;
+  }
+
+  .banner-imagem img,
+  .cuidados-grid img {
+    height: 300px;
+  }
+
+  .controles {
+    flex-direction: column;
+  }
+
+  .controles input {
+    max-width: 100%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

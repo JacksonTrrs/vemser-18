@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetPerto | Um mundo de patas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header-conteudo">
+      <a href="#" class="logo">🐾 Pet<span>Perto</span></a>
+
+      <button type="button" class="btn-menu" id="btn-menu" aria-label="Abrir menu">☰</button>
+
+      <nav>
+        <ul class="menu" id="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#racas">Raças</a></li>
+          <li><a href="#cuidados">Cuidados</a></li>
+          <li>
+            <a href="https://wa.me/5551999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20PetPerto%20e%20queria%20tirar%20uma%20d%C3%BAvida."
+              target="_blank" class="btn-whatsapp">WhatsApp</a>
+          </li>
+          <li><button type="button" id="btn-contraste" class="btn-contraste" aria-pressed="false">Alto Contraste</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner">
+      <div class="container banner-grid">
+        <div class="banner-texto">
+          <h1>Todo pet tem um jeito único de conquistar</h1>
+          <p>Conheça várias raças de cachorro e veja dicas para cuidar bem do seu melhor amigo.</p>
+          <a href="#racas" class="btn-primario">Ver as raças</a>
+        </div>
+        <div class="banner-imagem">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80"
+            alt="Cachorro olhando para a câmera">
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre" id="sobre">
+      <div class="container">
+        <h2>Sobre o PetPerto</h2>
+        <p>O PetPerto é um site para quem gosta de cachorros. Aqui você pode ver fotos de diferentes raças
+          (que vêm de uma API) e algumas dicas de cuidados para o dia a dia.</p>
+      </div>
+    </section>
+
+    <!-- CARDS DAS RAÇAS (API) -->
+    <section class="racas" id="racas">
+      <div class="container">
+        <h2>Conheça as raças</h2>
+        <p>As fotos são carregadas da Dog CEO API.</p>
+
+        <div class="controles">
+          <input type="text" id="input-busca" placeholder="Buscar raça...">
+          <button type="button" id="btn-carregar" class="btn-primario">Carregar mais cães</button>
+        </div>
+
+        <p id="mensagem" class="mensagem">Carregando...</p>
+
+        <div class="cards" id="lista-cards">
+          <!-- os cards são criados pelo JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CUIDADOS -->
+    <section class="cuidados" id="cuidados">
+      <div class="container cuidados-grid">
+        <img src="https://images.unsplash.com/photo-1551717743-49959800b1f6?auto=format&fit=crop&w=700&q=80"
+          alt="Cachorro passeando com o dono">
+
+        <div>
+          <h2>Dicas de cuidados</h2>
+          <ul class="lista-cuidados">
+            <li>
+              <strong>Alimentação</strong>
+              <p>Dê uma ração adequada para a idade e o tamanho do cachorro.</p>
+            </li>
+            <li>
+              <strong>Passeios e brincadeiras</strong>
+              <p>Separe um tempo todo dia para passear e brincar.</p>
+            </li>
+            <li>
+              <strong>Veterinário</strong>
+              <p>Mantenha as vacinas e o vermífugo sempre em dia.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato">
+      <div class="container contato-caixa">
+        <h2>Ficou com alguma dúvida?</h2>
+        <p>Mande uma mensagem pra gente no WhatsApp!</p>
+        <a href="https://wa.me/5551999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20PetPerto%20e%20queria%20tirar%20uma%20d%C3%BAvida."
+          target="_blank" class="btn-whatsapp">Chamar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <p>PetPerto &copy; <span id="ano-atual"></span> - Projeto feito para a Task02 do VemSer</p>
+    </div>
+  </footer>
+
+</body>
+</html>
